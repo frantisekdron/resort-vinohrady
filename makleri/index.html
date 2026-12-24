@@ -53,6 +53,7 @@ h1{margin-top:6px;font-weight:600;font-size:clamp(38px,7vw,72px);line-height:1.0
 .tma{background:var(--ink);color:var(--paper)}
 .tma .uvod-p{color:#d9cfbd}
 .videa{display:grid;grid-template-columns:repeat(2,1fr);gap:36px 32px;margin-top:32px}
+@media (min-width:761px){.vid:first-child:nth-last-child(odd){grid-column:1/-1}}
 .vid video{width:100%;aspect-ratio:16/9;background:#000;border-radius:4px}
 .vid h3{margin-top:14px;font-size:19px;font-weight:600;line-height:1.3}
 .vid h3 span{font-weight:400;color:#c9bda6}
@@ -69,7 +70,7 @@ h1{margin-top:6px;font-weight:600;font-size:clamp(38px,7vw,72px);line-height:1.0
 .fakta dt{color:var(--olive);font-weight:500;padding-right:36px}
 
 .pisek{background:var(--sand)}
-.motivy{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:30px 0 28px}
+.motivy{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:30px 0 28px}
 .motivy img{width:100%;border-radius:4px}
 
 .kont{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
@@ -110,7 +111,7 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:13.5px;border-top:1px so
 <main>
 <section><div class="w">
   <h2>Jak na to</h2>
-  <ol class="kroky"><li>Nahlaste nám klienta.</li><li>Pošlete mu video.</li><li>Když koupí, dostanete od nás 2 %.</li></ol>
+  <ol class="kroky"><li>Nahlaste nám klienta.</li><li>Pošlete mu video.</li><li>Když koupí, dostanete od nás 2 % z ceny bez DPH.</li></ol>
   <p class="proc">Klienta nahlaste dřív, než mu video pošlete. Na konci videí je kontakt na prodejce resortu a klient se může ozvat přímo jemu. Díky nahlášení víme, že přišel od vás.</p>
 </div></section>
 
@@ -118,9 +119,10 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:13.5px;border-top:1px so
   <h2>Videa pro vaše klienty</h2>
   <p class="uvod-p">Stáhněte si je, nebo klientovi pošlete odkaz. Otevře se mu jen video, o provizi se nic nedozví.</p>
   <div class="videa">
-<article class="vid"><video controls playsinline preload="none" poster="../img/resort-vinohrady-sirka.jpg" src="../video/resort-vinohrady-sirka.mp4" aria-label="Hlavní video"></video><h3>Hlavní video <span>1:58</span></h3><ul><li><span>Na šířku</span><a href="../video/resort-vinohrady-sirka.mp4" download="resort-vinohrady-sirka.mp4" aria-label="Stáhnout: Hlavní video, na šířku">Stáhnout</a><button type="button" data-odkaz="../video/resort-vinohrady-sirka.mp4" aria-label="Kopírovat odkaz: Hlavní video, na šířku">Kopírovat odkaz</button></li><li><span>Na výšku</span><a href="../video/resort-vinohrady-vyska.mp4" download="resort-vinohrady-vyska.mp4" aria-label="Stáhnout: Hlavní video, na výšku">Stáhnout</a><button type="button" data-odkaz="../video/resort-vinohrady-vyska.mp4" aria-label="Kopírovat odkaz: Hlavní video, na výšku">Kopírovat odkaz</button></li></ul></article>
+<article class="vid"><video controls playsinline preload="none" poster="../img/resort-vinohrady-sirka.jpg" src="../video/resort-vinohrady-sirka.mp4" aria-label="Hlavní video"></video><h3>Hlavní video <span>2:12</span></h3><ul><li><span>Na šířku</span><a href="../video/resort-vinohrady-sirka.mp4" download="resort-vinohrady-sirka.mp4" aria-label="Stáhnout: Hlavní video, na šířku">Stáhnout</a><button type="button" data-odkaz="../video/resort-vinohrady-sirka.mp4" aria-label="Kopírovat odkaz: Hlavní video, na šířku">Kopírovat odkaz</button></li><li><span>Na výšku</span><a href="../video/resort-vinohrady-vyska.mp4" download="resort-vinohrady-vyska.mp4" aria-label="Stáhnout: Hlavní video, na výšku">Stáhnout</a><button type="button" data-odkaz="../video/resort-vinohrady-vyska.mp4" aria-label="Kopírovat odkaz: Hlavní video, na výšku">Kopírovat odkaz</button></li></ul></article>
 <article class="vid"><video controls playsinline preload="none" poster="../img/vlastnit-uzivat-pronajimat-sirka.jpg" src="../video/vlastnit-uzivat-pronajimat-sirka.mp4" aria-label="Vlastnit, užívat, pronajímat"></video><h3>Vlastnit, užívat, pronajímat <span>24 s</span></h3><ul><li><span>Na šířku</span><a href="../video/vlastnit-uzivat-pronajimat-sirka.mp4" download="vlastnit-uzivat-pronajimat-sirka.mp4" aria-label="Stáhnout: Vlastnit, užívat, pronajímat, na šířku">Stáhnout</a><button type="button" data-odkaz="../video/vlastnit-uzivat-pronajimat-sirka.mp4" aria-label="Kopírovat odkaz: Vlastnit, užívat, pronajímat, na šířku">Kopírovat odkaz</button></li><li><span>Na výšku</span><a href="../video/vlastnit-uzivat-pronajimat-vyska.mp4" download="vlastnit-uzivat-pronajimat-vyska.mp4" aria-label="Stáhnout: Vlastnit, užívat, pronajímat, na výšku">Stáhnout</a><button type="button" data-odkaz="../video/vlastnit-uzivat-pronajimat-vyska.mp4" aria-label="Kopírovat odkaz: Vlastnit, užívat, pronajímat, na výšku">Kopírovat odkaz</button></li><li><span>Čtverec</span><a href="../video/vlastnit-uzivat-pronajimat-ctverec.mp4" download="vlastnit-uzivat-pronajimat-ctverec.mp4" aria-label="Stáhnout: Vlastnit, užívat, pronajímat, čtverec">Stáhnout</a><button type="button" data-odkaz="../video/vlastnit-uzivat-pronajimat-ctverec.mp4" aria-label="Kopírovat odkaz: Vlastnit, užívat, pronajímat, čtverec">Kopírovat odkaz</button></li></ul></article>
 <article class="vid"><video controls playsinline preload="none" poster="../img/misto-ktere-ma-vsechno-sirka.jpg" src="../video/misto-ktere-ma-vsechno-sirka.mp4" aria-label="Místo, které má všechno"></video><h3>Místo, které má všechno <span>22 s</span></h3><ul><li><span>Na šířku</span><a href="../video/misto-ktere-ma-vsechno-sirka.mp4" download="misto-ktere-ma-vsechno-sirka.mp4" aria-label="Stáhnout: Místo, které má všechno, na šířku">Stáhnout</a><button type="button" data-odkaz="../video/misto-ktere-ma-vsechno-sirka.mp4" aria-label="Kopírovat odkaz: Místo, které má všechno, na šířku">Kopírovat odkaz</button></li><li><span>Na výšku</span><a href="../video/misto-ktere-ma-vsechno-vyska.mp4" download="misto-ktere-ma-vsechno-vyska.mp4" aria-label="Stáhnout: Místo, které má všechno, na výšku">Stáhnout</a><button type="button" data-odkaz="../video/misto-ktere-ma-vsechno-vyska.mp4" aria-label="Kopírovat odkaz: Místo, které má všechno, na výšku">Kopírovat odkaz</button></li><li><span>Čtverec</span><a href="../video/misto-ktere-ma-vsechno-ctverec.mp4" download="misto-ktere-ma-vsechno-ctverec.mp4" aria-label="Stáhnout: Místo, které má všechno, čtverec">Stáhnout</a><button type="button" data-odkaz="../video/misto-ktere-ma-vsechno-ctverec.mp4" aria-label="Kopírovat odkaz: Místo, které má všechno, čtverec">Kopírovat odkaz</button></li></ul></article>
+<article class="vid"><video controls playsinline preload="none" poster="../img/od-500-tisic-sirka.jpg" src="../video/od-500-tisic-sirka.mp4" aria-label="Od 500 000 Kč"></video><h3>Od 500 000 Kč <span>22 s</span></h3><ul><li><span>Na šířku</span><a href="../video/od-500-tisic-sirka.mp4" download="od-500-tisic-sirka.mp4" aria-label="Stáhnout: Od 500 000 Kč, na šířku">Stáhnout</a><button type="button" data-odkaz="../video/od-500-tisic-sirka.mp4" aria-label="Kopírovat odkaz: Od 500 000 Kč, na šířku">Kopírovat odkaz</button></li><li><span>Na výšku</span><a href="../video/od-500-tisic-vyska.mp4" download="od-500-tisic-vyska.mp4" aria-label="Stáhnout: Od 500 000 Kč, na výšku">Stáhnout</a><button type="button" data-odkaz="../video/od-500-tisic-vyska.mp4" aria-label="Kopírovat odkaz: Od 500 000 Kč, na výšku">Kopírovat odkaz</button></li><li><span>Čtverec</span><a href="../video/od-500-tisic-ctverec.mp4" download="od-500-tisic-ctverec.mp4" aria-label="Stáhnout: Od 500 000 Kč, čtverec">Stáhnout</a><button type="button" data-odkaz="../video/od-500-tisic-ctverec.mp4" aria-label="Kopírovat odkaz: Od 500 000 Kč, čtverec">Kopírovat odkaz</button></li></ul></article>
 <article class="vid"><video controls playsinline preload="none" poster="../img/mapa-okoli.jpg" src="../video/mapa-okoli.mp4" aria-label="3D mapa okolí"></video><h3>3D mapa okolí <span>11 s</span></h3><ul><li><span>Bez zvuku</span><a href="../video/mapa-okoli.mp4" download="mapa-okoli.mp4" aria-label="Stáhnout: 3D mapa okolí, bez zvuku">Stáhnout</a><button type="button" data-odkaz="../video/mapa-okoli.mp4" aria-label="Kopírovat odkaz: 3D mapa okolí, bez zvuku">Kopírovat odkaz</button></li></ul></article>
   </div>
 </div></section>
@@ -133,6 +135,7 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:13.5px;border-top:1px so
     <dt>Autem</dt><dd>Valtice i Lednice 6 min, Mikulov 18 min, Brno 51 min, Vídeň a Bratislava asi hodinu</dd>
     <dt>Užívání</dt><dd>bez limitu nocí v roce, volný termín si majitel rezervuje v aplikaci</dd>
     <dt>Pronájem</dt><dd>když tam majitel není, pronajímá Rentia Places a majitelům jde 70 % čistých tržeb, výnos není garantovaný</dd>
+    <dt>Crowdfunding</dt><dd>kdo nechce celý apartmán, může se přes myRentia zapojit od 500 000 Kč, podmínky a rizika jsou v podkladech</dd>
     <dt>Prodej</dt><dd>neveřejný předprodej, přístup k nabídce přijde klientovi e-mailem</dd>
     <dt>Otevření</dt><dd>konec roku 2027</dd>
   </dl>
@@ -146,9 +149,11 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:13.5px;border-top:1px so
 <img src="../img/motiv-a2.jpg" alt="Apartmán u Lednice a Valtic, areál z dronu" width="640" height="640" loading="lazy">
 <img src="../img/motiv-c1.jpg" alt="Valtice i Lednice 6 minut, zámek Valtice" width="640" height="640" loading="lazy">
 <img src="../img/motiv-c2.jpg" alt="Valtice i Lednice 6 minut, bazén" width="640" height="640" loading="lazy">
+<img src="../img/motiv-b1.jpg" alt="Od 500 000 Kč, noční pohled" width="640" height="640" loading="lazy">
+<img src="../img/motiv-b2.jpg" alt="Od 500 000 Kč, před a po" width="640" height="640" loading="lazy">
   </div>
-  <a class="btn btn-1" href="../ke-stazeni/Resort_Vinohrady_grafika.zip" download>Stáhnout bannery (ZIP, 9 MB)</a>
-  <p class="uvod-p">4 motivy, každý v 11 rozměrech. K tomu logo resortu a fotky bez textu.</p>
+  <a class="btn btn-1" href="../ke-stazeni/Resort_Vinohrady_grafika.zip" download>Stáhnout bannery (ZIP, 15 MB)</a>
+  <p class="uvod-p">6 motivů, každý v 11 rozměrech. K tomu logo resortu a fotky bez textu.</p>
 </div></section>
 
 <section id="nahlasit"><div class="w kont">
