@@ -48,6 +48,7 @@ h1{margin-top:6px;font-weight:600;font-size:clamp(38px,7vw,72px);line-height:1.0
 .kroky{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:30px;counter-reset:k}
 .kroky li{counter-increment:k;border-top:2px solid var(--olive);padding-top:16px;font-size:20px;line-height:1.35;font-weight:500}
 .kroky li::before{content:counter(k);display:block;color:var(--olive);font-size:15px;margin-bottom:6px}
+.kroky span{display:block;margin-top:8px;font-size:17px;font-weight:400;line-height:1.5}
 .proc{margin-top:30px;max-width:62ch}
 
 .tma{background:var(--ink);color:var(--paper)}
@@ -111,7 +112,7 @@ footer{padding:22px 0 34px;color:var(--muted);font-size:13.5px;border-top:1px so
 <main>
 <section><div class="w">
   <h2>Jak na to</h2>
-  <ol class="kroky"><li>Nahlaste nám klienta.</li><li>Pošlete mu video.</li><li>Když koupí, dostanete od nás 2 % z ceny bez DPH.</li></ol>
+  <ol class="kroky"><li>Nahlaste nám klienta.</li><li>Pošlete mu video.</li><li>Když koupí, dostanete od nás 2 % z ceny bez DPH.<span>Když vstoupí přes crowdfunding, dostanete 2 % z částky, kterou vloží.</span></li></ol>
   <p class="proc">Klienta nahlaste dřív, než mu video pošlete. Na konci videí je kontakt na prodejce resortu a klient se může ozvat přímo jemu. Díky nahlášení víme, že přišel od vás.</p>
 </div></section>
 
